@@ -1,7 +1,7 @@
 ## Main features
 
 * Easily rename classes, fields, methods by clicking, renaming, and pressing enter.
-* Syntax highlighted java source *(Decompiled by [CFR](http://www.benf.org/other/cfr/), highlighted and more by [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea)).
+* Syntax highlighted java source *(Decompiled by [CFR](http://www.benf.org/other/cfr/))*, highlighted and more by [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea)).
 * Search for values in the the constant pools of any class *(Remapped values also supported by search)*
   * Search by type:
     * UTF8 - Any text constant
